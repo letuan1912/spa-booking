@@ -1,0 +1,130 @@
+.admin-wrapper { display: flex; min-height: 100vh; }
+.admin-sidebar { width: 220px; background: #2e2620; color: #fff; flex-shrink: 0; }
+.admin-logo { padding: 20px; font-size: 20px; font-weight: bold; border-bottom: 1px solid #4a3f34; }
+.admin-sidebar nav { display: flex; flex-direction: column; }
+.admin-sidebar nav a { color: #ddd; padding: 14px 20px; text-decoration: none; }
+.admin-sidebar nav a:hover, .admin-sidebar nav a.active { background: #a97155; color: #fff; }
+.admin-main { flex: 1; background: #f5f2ee; }
+.admin-topbar { background: #fff; padding: 16px 24px; box-shadow: 0 1px 4px rgba(0,0,0,.05); }
+.admin-content { padding: 24px; }
+
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.stat-card { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.05); }
+.stat-card .num { font-size: 28px; font-weight: bold; color: #a97155; }
+
+.admin-login-body { display: flex; align-items: center; justify-content: center; min-height: 100vh; background: #2e2620; }
+.admin-login-box { background: #fff; padding: 40px; border-radius: 12px; width: 360px; }
+
+.filter-bar { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; align-items: end; }
+.filter-bar > div { display: flex; flex-direction: column; }
+.filter-bar label { font-size: 12px; margin-bottom: 4px; }
+
+.form-row { display: flex; gap: 16px; flex-wrap: wrap; }
+.form-row > div { flex: 1; min-width: 200px; }
+
+select.status-select { padding: 4px; font-size: 13px; }
+
+.appointment-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0;
+}
+
+.appointment-calendar {
+    overflow-x: auto;
+}
+
+.appointment-calendar .data-table th,
+.appointment-calendar .data-table td {
+    vertical-align: top;
+}
+
+.appointment-calendar .data-table td {
+    min-width: 200px;
+}
+
+.appointment-empty {
+    margin: 6px 0;
+    color: #595959;
+}
+
+.appointment-card {
+    border: 1px solid #ded6c6;
+    border-radius: 8px;
+    margin-top: 8px;
+    padding: 10px;
+    background: #fff;
+}
+
+.appointment-card form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 6px;
+    margin: 8px 0;
+}
+
+.appointment-card select,
+.appointment-card input {
+    display: block;
+    max-width: 100%;
+}
+
+.appointment-card summary {
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.revenue-chart {
+    margin: 12px 0 24px;
+    padding: 20px;
+    border: 1px solid #e5ded4;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.revenue-chart figcaption {
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.revenue-chart-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+}
+
+.revenue-chart-pie {
+    width: min(100%, 220px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+}
+
+.revenue-chart-legend {
+    flex: 1 1 240px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.revenue-chart-legend li {
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr) auto auto;
+    gap: 10px;
+    align-items: baseline;
+    padding: 6px 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.revenue-chart-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+.revenue-chart-amount {
+    white-space: nowrap;
+}
+

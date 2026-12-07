@@ -1,0 +1,60 @@
+Options -Indexes
+
+<FilesMatch "\.(sql|md)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+<Files "khoitao.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+RewriteEngine On
+RewriteBase /spa-booking/
+
+# URL cũ ở thư mục gốc
+RewriteRule ^about\.php$ trang/gioithieu.php [L,R=301]
+RewriteRule ^contact\.php$ trang/lienhe.php [L,R=301]
+RewriteRule ^booking\.php$ trang/dat-lich.php [L,R=301,QSA]
+RewriteRule ^newsletter\.php$ trang/bantin.php [L,R=301]
+RewriteRule ^services\.php$ trang/dichvu/ [L,R=301,QSA]
+RewriteRule ^service\.php$ trang/dichvu/chitiet.php [L,R=301,QSA]
+RewriteRule ^packages\.php$ trang/dichvu/goi.php [L,R=301]
+RewriteRule ^team\.php$ trang/khampha/doingu.php [L,R=301]
+RewriteRule ^gallery\.php$ trang/khampha/khonggian.php [L,R=301]
+RewriteRule ^membership\.php$ trang/khampha/thanhvien.php [L,R=301]
+RewriteRule ^gift\.php$ trang/khampha/quatang.php [L,R=301]
+RewriteRule ^journal\.php$ trang/nhatky/ [L,R=301]
+RewriteRule ^article\.php$ trang/nhatky/baiviet.php [L,R=301,QSA]
+
+# URL cũ trong thư mục pages
+RewriteRule ^pages/boot\.php$ trang/khoitao.php [L,R=301]
+RewriteRule ^pages/booking\.php$ trang/dat-lich.php [L,R=301,QSA]
+RewriteRule ^pages/about\.php$ trang/gioithieu.php [L,R=301]
+RewriteRule ^pages/contact\.php$ trang/lienhe.php [L,R=301]
+RewriteRule ^pages/newsletter\.php$ trang/bantin.php [L,R=301]
+RewriteRule ^pages/services/?$ trang/dichvu/ [L,R=301]
+RewriteRule ^pages/services/index\.php$ trang/dichvu/ [L,R=301]
+RewriteRule ^pages/services/detail\.php$ trang/dichvu/chitiet.php [L,R=301,QSA]
+RewriteRule ^pages/services/packages\.php$ trang/dichvu/goi.php [L,R=301]
+RewriteRule ^pages/maison/team\.php$ trang/khampha/doingu.php [L,R=301]
+RewriteRule ^pages/maison/gallery\.php$ trang/khampha/khonggian.php [L,R=301]
+RewriteRule ^pages/maison/membership\.php$ trang/khampha/thanhvien.php [L,R=301]
+RewriteRule ^pages/maison/gift\.php$ trang/khampha/quatang.php [L,R=301]
+RewriteRule ^pages/journal/?$ trang/nhatky/ [L,R=301]
+RewriteRule ^pages/journal/index\.php$ trang/nhatky/ [L,R=301]
+RewriteRule ^pages/journal/article\.php$ trang/nhatky/baiviet.php [L,R=301,QSA]
+
+# URL cũ khu vực khách hàng
+RewriteRule ^customer/login\.php$ khachhang/dangnhap.php [L,R=301,QSA]
+RewriteRule ^customer/register\.php$ khachhang/dangky.php [L,R=301]
+RewriteRule ^customer/dashboard\.php$ khachhang/taikhoan.php [L,R=301]
+RewriteRule ^customer/my-appointments\.php$ khachhang/lichhen.php [L,R=301,QSA]
+RewriteRule ^customer/notifications\.php$ khachhang/thongbao.php [L,R=301,QSA]
+RewriteRule ^customer/logout\.php$ khachhang/dangxuat.php [L,R=301]
+
+# URL cũ thanh toán
+RewriteRule ^payment/vnpay\.php$ thanhtoan/vnpay.php [L,R=301,QSA]
+RewriteRule ^payment/sandbox\.php$ thanhtoan/thu-nghiem.php [L,R=301,QSA]
+RewriteRule ^payment/vnpay_return\.php$ thanhtoan/ketqua-vnpay.php [L,R=301,QSA]

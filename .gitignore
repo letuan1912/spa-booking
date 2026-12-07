@@ -1,0 +1,14 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# User generated content and runtime data
+/uploads/*
+!/uploads/.gitkeep
+/storage/mail/*
+!/storage/mail/.gitkeep
+
+# Local diagnostics and generated reports
+/test-gemini.php
+/Bao-cao-tot-nghiep-Lotus-Spa*.docx
